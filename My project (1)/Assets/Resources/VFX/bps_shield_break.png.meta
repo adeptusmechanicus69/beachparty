@@ -1,0 +1,1180 @@
+fileFormatVersion: 2
+guid: 7268ff8e7f2b5184481a456d1c847a75
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 895478792924119471
+    second: bps_shield_break_0
+  - first:
+      213: -1775297756860319816
+    second: bps_shield_break_1
+  - first:
+      213: 1457807714851562596
+    second: bps_shield_break_2
+  - first:
+      213: -2305144095545775872
+    second: bps_shield_break_3
+  - first:
+      213: 295442646344985272
+    second: bps_shield_break_4
+  - first:
+      213: 7874677905422064269
+    second: bps_shield_break_5
+  - first:
+      213: 7102180415861898631
+    second: bps_shield_break_6
+  - first:
+      213: 5868560055393433029
+    second: bps_shield_break_7
+  - first:
+      213: -7552105064604552102
+    second: bps_shield_break_8
+  - first:
+      213: 1940800430421173607
+    second: bps_shield_break_9
+  - first:
+      213: 8070397970291498204
+    second: bps_shield_break_10
+  - first:
+      213: 80302837359318055
+    second: bps_shield_break_11
+  - first:
+      213: -5167650204886605117
+    second: bps_shield_break_12
+  - first:
+      213: -5706571648534647008
+    second: bps_shield_break_13
+  - first:
+      213: -9193434363784868443
+    second: bps_shield_break_14
+  - first:
+      213: -8272262006691182217
+    second: bps_shield_break_15
+  - first:
+      213: -267276293833797831
+    second: bps_shield_break_16
+  - first:
+      213: 2339820633965244024
+    second: bps_shield_break_17
+  - first:
+      213: 483095224150082948
+    second: bps_shield_break_18
+  - first:
+      213: -7447729905222057249
+    second: bps_shield_break_19
+  - first:
+      213: 4207753787777690532
+    second: bps_shield_break_20
+  - first:
+      213: 5013132171762731107
+    second: bps_shield_break_21
+  - first:
+      213: 3472071430529323731
+    second: bps_shield_break_22
+  - first:
+      213: -2048749512372616868
+    second: bps_shield_break_23
+  - first:
+      213: -3487339898407779124
+    second: bps_shield_break_24
+  - first:
+      213: 4274438885186057993
+    second: bps_shield_break_25
+  - first:
+      213: -8561813776866655453
+    second: bps_shield_break_26
+  - first:
+      213: 7158034248866588113
+    second: bps_shield_break_27
+  - first:
+      213: -5474162859361944706
+    second: bps_shield_break_28
+  - first:
+      213: -9175580105817600561
+    second: bps_shield_break_29
+  - first:
+      213: 2532748706189534433
+    second: bps_shield_break_30
+  - first:
+      213: -6976813846398801969
+    second: bps_shield_break_31
+  - first:
+      213: -559947686927802124
+    second: bps_shield_break_32
+  - first:
+      213: -3174005942553464900
+    second: bps_shield_break_33
+  - first:
+      213: 6536498993357375606
+    second: bps_shield_break_34
+  - first:
+      213: 4189818449948503006
+    second: bps_shield_break_35
+  - first:
+      213: 8728778017931943987
+    second: bps_shield_break_36
+  - first:
+      213: 4807361478590445667
+    second: bps_shield_break_37
+  - first:
+      213: 9101444097156441769
+    second: bps_shield_break_38
+  - first:
+      213: -2187407524700160709
+    second: bps_shield_break_39
+  - first:
+      213: 8429452554493519273
+    second: bps_shield_break_40
+  - first:
+      213: -4629016709825615372
+    second: bps_shield_break_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bps_shield_break_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 62
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1432cb7316d6c00800000000000000
+      internalID: 895478792924119471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_1
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 62
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7fac79810ec57e0800000000000000
+      internalID: -1775297756860319816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_2
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 62
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4642d82946c2b3410800000000000000
+      internalID: 1457807714851562596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_3
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 62
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009a7e488ab7200e0800000000000000
+      internalID: -2305144095545775872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_4
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 62
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bae4e2858f991400800000000000000
+      internalID: 295442646344985272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_5
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 62
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a9c4945d9784d60800000000000000
+      internalID: 7874677905422064269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_6
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 62
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d3f229573009260800000000000000
+      internalID: 7102180415861898631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_7
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 62
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5b5c40740517150800000000000000
+      internalID: 5868560055393433029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_8
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 62
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5431ddd478813790800000000000000
+      internalID: -7552105064604552102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_9
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 62
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765ed2b65bb1fea10800000000000000
+      internalID: 1940800430421173607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_10
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 60
+        width: 90
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc1247f130dfff60800000000000000
+      internalID: 8070397970291498204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_11
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 57
+        width: 90
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724124f410b4d1100800000000000000
+      internalID: 80302837359318055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_12
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 55
+        width: 90
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2624e9481d848b0800000000000000
+      internalID: -5167650204886605117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_13
+      rect:
+        serializedVersion: 2
+        x: 2034
+        y: 52
+        width: 93
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fe6c3025f2ec0b0800000000000000
+      internalID: -5706571648534647008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_14
+      rect:
+        serializedVersion: 2
+        x: 2186
+        y: 51
+        width: 100
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adcbb0b72c5a6080800000000000000
+      internalID: -9193434363784868443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_15
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 50
+        width: 105
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77946328885033d80800000000000000
+      internalID: -8272262006691182217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_16
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 103
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f472970a17a4cf0800000000000000
+      internalID: -267276293833797831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_17
+      rect:
+        serializedVersion: 2
+        x: 2491
+        y: 91
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ea0ad3876b87020800000000000000
+      internalID: 2339820633965244024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_18
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 94
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485472cfb8c44b600800000000000000
+      internalID: 483095224150082948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_19
+      rect:
+        serializedVersion: 2
+        x: 2533
+        y: 83
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd28f286c1954a890800000000000000
+      internalID: -7447729905222057249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_20
+      rect:
+        serializedVersion: 2
+        x: 2535
+        y: 103
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab2bceb6c1f46a30800000000000000
+      internalID: 4207753787777690532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_21
+      rect:
+        serializedVersion: 2
+        x: 2561
+        y: 87
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36800064629329540800000000000000
+      internalID: 5013132171762731107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_22
+      rect:
+        serializedVersion: 2
+        x: 2567
+        y: 99
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d29b7bf1964f2030800000000000000
+      internalID: 3472071430529323731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_23
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 86
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5186495c216193e0800000000000000
+      internalID: -2048749512372616868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_24
+      rect:
+        serializedVersion: 2
+        x: 2651
+        y: 100
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc48b50d6da7a9fc0800000000000000
+      internalID: -3487339898407779124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_25
+      rect:
+        serializedVersion: 2
+        x: 2398
+        y: 51
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907b1a5e48bd15b30800000000000000
+      internalID: 4274438885186057993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_26
+      rect:
+        serializedVersion: 2
+        x: 2481
+        y: 56
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32341dc7bb35e2980800000000000000
+      internalID: -8561813776866655453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_27
+      rect:
+        serializedVersion: 2
+        x: 2562
+        y: 44
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5e5c57932765360800000000000000
+      internalID: 7158034248866588113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_28
+      rect:
+        serializedVersion: 2
+        x: 2626
+        y: 46
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b381df1edd704b0800000000000000
+      internalID: -5474162859361944706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_29
+      rect:
+        serializedVersion: 2
+        x: 2758
+        y: 63
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdc990128ac9a080800000000000000
+      internalID: -9175580105817600561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_30
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 52
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4e1c97781262320800000000000000
+      internalID: 2532748706189534433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_31
+      rect:
+        serializedVersion: 2
+        x: 2381
+        y: 47
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc76f5d75c06d2f90800000000000000
+      internalID: -6976813846398801969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_32
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 43
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0edd3ab8aaa38f0800000000000000
+      internalID: -559947686927802124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_33
+      rect:
+        serializedVersion: 2
+        x: 2537
+        y: 34
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf2f1f696aa3f3d0800000000000000
+      internalID: -3174005942553464900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_34
+      rect:
+        serializedVersion: 2
+        x: 2556
+        y: 40
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678c3cdd33f46ba50800000000000000
+      internalID: 6536498993357375606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_35
+      rect:
+        serializedVersion: 2
+        x: 2749
+        y: 34
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbee8e7ea9352a30800000000000000
+      internalID: 4189818449948503006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_36
+      rect:
+        serializedVersion: 2
+        x: 2786
+        y: 37
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330621a3c59d22970800000000000000
+      internalID: 8728778017931943987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_37
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 32
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368b7465bcd27b240800000000000000
+      internalID: 4807361478590445667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_38
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 29
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6e5125f23de4e70800000000000000
+      internalID: 9101444097156441769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_39
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 18
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3dfa371274c4a1e0800000000000000
+      internalID: -2187407524700160709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_40
+      rect:
+        serializedVersion: 2
+        x: 2714
+        y: 25
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a56899ef6e6bf470800000000000000
+      internalID: 8429452554493519273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_shield_break_41
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 30
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f92f77f3dd62cfb0800000000000000
+      internalID: -4629016709825615372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

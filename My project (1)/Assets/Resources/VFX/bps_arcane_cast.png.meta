@@ -1,0 +1,1630 @@
+fileFormatVersion: 2
+guid: 041209cddf9047d4e89c1f144e3adcf0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2715253694930674678
+    second: bps_arcane_cast_0
+  - first:
+      213: 3663034326253345003
+    second: bps_arcane_cast_1
+  - first:
+      213: -6449296673809451211
+    second: bps_arcane_cast_2
+  - first:
+      213: -1573287132606837762
+    second: bps_arcane_cast_3
+  - first:
+      213: -7578673498438601544
+    second: bps_arcane_cast_4
+  - first:
+      213: 2397757743266189022
+    second: bps_arcane_cast_5
+  - first:
+      213: 3971529414261897869
+    second: bps_arcane_cast_6
+  - first:
+      213: -8603326404556071546
+    second: bps_arcane_cast_7
+  - first:
+      213: -1363034594712876200
+    second: bps_arcane_cast_8
+  - first:
+      213: 8010196610000199872
+    second: bps_arcane_cast_9
+  - first:
+      213: 4407414468804815505
+    second: bps_arcane_cast_10
+  - first:
+      213: -5845049379095567086
+    second: bps_arcane_cast_11
+  - first:
+      213: -3812755603418623851
+    second: bps_arcane_cast_12
+  - first:
+      213: 8522631021651331240
+    second: bps_arcane_cast_13
+  - first:
+      213: 2525810566963561071
+    second: bps_arcane_cast_14
+  - first:
+      213: -361698843538689897
+    second: bps_arcane_cast_15
+  - first:
+      213: -7967564813568132375
+    second: bps_arcane_cast_16
+  - first:
+      213: 1710148172713947749
+    second: bps_arcane_cast_17
+  - first:
+      213: -7243976719948292420
+    second: bps_arcane_cast_18
+  - first:
+      213: 3859244850417108282
+    second: bps_arcane_cast_19
+  - first:
+      213: -5225998258053955565
+    second: bps_arcane_cast_20
+  - first:
+      213: 8941374294894795289
+    second: bps_arcane_cast_21
+  - first:
+      213: -9140994978448358483
+    second: bps_arcane_cast_22
+  - first:
+      213: 8130974188344920517
+    second: bps_arcane_cast_23
+  - first:
+      213: 1759434934336686329
+    second: bps_arcane_cast_24
+  - first:
+      213: -2893744742160108898
+    second: bps_arcane_cast_25
+  - first:
+      213: -5348046613139139449
+    second: bps_arcane_cast_26
+  - first:
+      213: -4103197654394650804
+    second: bps_arcane_cast_27
+  - first:
+      213: 4421488487543822805
+    second: bps_arcane_cast_28
+  - first:
+      213: 4482689365111269714
+    second: bps_arcane_cast_29
+  - first:
+      213: -6878026128647810180
+    second: bps_arcane_cast_30
+  - first:
+      213: 1494272121523037520
+    second: bps_arcane_cast_31
+  - first:
+      213: 2772280699691635826
+    second: bps_arcane_cast_32
+  - first:
+      213: 1730274563021338224
+    second: bps_arcane_cast_33
+  - first:
+      213: 4267084079134584181
+    second: bps_arcane_cast_34
+  - first:
+      213: 1478847813326214619
+    second: bps_arcane_cast_35
+  - first:
+      213: 4624641475936990562
+    second: bps_arcane_cast_36
+  - first:
+      213: -912731695354224626
+    second: bps_arcane_cast_37
+  - first:
+      213: 8080832416553552756
+    second: bps_arcane_cast_38
+  - first:
+      213: -573978378665894548
+    second: bps_arcane_cast_39
+  - first:
+      213: -405295550906724753
+    second: bps_arcane_cast_40
+  - first:
+      213: 4460244063311307631
+    second: bps_arcane_cast_41
+  - first:
+      213: 3741878856542982184
+    second: bps_arcane_cast_42
+  - first:
+      213: 767183542226605426
+    second: bps_arcane_cast_43
+  - first:
+      213: 667256298221718973
+    second: bps_arcane_cast_44
+  - first:
+      213: 5591057198488354762
+    second: bps_arcane_cast_45
+  - first:
+      213: 2344107812907470219
+    second: bps_arcane_cast_46
+  - first:
+      213: 2696779383761670983
+    second: bps_arcane_cast_47
+  - first:
+      213: -1842571582097012702
+    second: bps_arcane_cast_48
+  - first:
+      213: -7782489494651561127
+    second: bps_arcane_cast_49
+  - first:
+      213: 7099927017133068602
+    second: bps_arcane_cast_50
+  - first:
+      213: 5257413949530949599
+    second: bps_arcane_cast_51
+  - first:
+      213: -5906214554364699376
+    second: bps_arcane_cast_52
+  - first:
+      213: -7742448293339756699
+    second: bps_arcane_cast_53
+  - first:
+      213: 8836919975109332168
+    second: bps_arcane_cast_54
+  - first:
+      213: 6859905756657284605
+    second: bps_arcane_cast_55
+  - first:
+      213: 5055224041124988082
+    second: bps_arcane_cast_56
+  - first:
+      213: 2302506501118326113
+    second: bps_arcane_cast_57
+  - first:
+      213: -660895073108119484
+    second: bps_arcane_cast_58
+  - first:
+      213: -5441628122412685030
+    second: bps_arcane_cast_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bps_arcane_cast_0
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 199
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3e86979d48ea520800000000000000
+      internalID: 2715253694930674678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_1
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 201
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be89468ef46b5d230800000000000000
+      internalID: 3663034326253345003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_2
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 202
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537ba7258de7f76a0800000000000000
+      internalID: -6449296673809451211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_3
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 204
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbc64340bf8a2ae0800000000000000
+      internalID: -1573287132606837762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_4
+      rect:
+        serializedVersion: 2
+        x: 2384
+        y: 200
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b476e05b9423d690800000000000000
+      internalID: -7578673498438601544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_5
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 197
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edec2d0b6fb864120800000000000000
+      internalID: 2397757743266189022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_6
+      rect:
+        serializedVersion: 2
+        x: 2594
+        y: 203
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a7810d5f4bd1730800000000000000
+      internalID: 3971529414261897869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 185
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d52b9a738da9880800000000000000
+      internalID: -8603326404556071546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_8
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 191
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b029df147851de0800000000000000
+      internalID: -1363034594712876200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_9
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 193
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0a910806fe92f60800000000000000
+      internalID: 8010196610000199872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_10
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 194
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a270f9b184a2d30800000000000000
+      internalID: 4407414468804815505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_11
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 196
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2152460ee8632eea0800000000000000
+      internalID: -5845049379095567086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_12
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 197
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5905ad2cafe561bc0800000000000000
+      internalID: -3812755603418623851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_13
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 182
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8804562c7764670800000000000000
+      internalID: 8522631021651331240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_14
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 190
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f628acd045b7d0320800000000000000
+      internalID: 2525810566963561071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_15
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 184
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790f43371dcfafaf0800000000000000
+      internalID: -361698843538689897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_16
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 193
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eabe5a14068d6190800000000000000
+      internalID: -7967564813568132375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_17
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 190
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562f5ebc3baabb710800000000000000
+      internalID: 1710148172713947749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_18
+      rect:
+        serializedVersion: 2
+        x: 2172
+        y: 196
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe584ead89387b90800000000000000
+      internalID: -7243976719948292420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_19
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 194
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a350e5a8ebace8530800000000000000
+      internalID: 3859244850417108282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_20
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 190
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31042e7d5468977b0800000000000000
+      internalID: -5225998258053955565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_21
+      rect:
+        serializedVersion: 2
+        x: 2597
+        y: 193
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a530b3c84261c70800000000000000
+      internalID: 8941374294894795289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_22
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 188
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3c4f78f79a42180800000000000000
+      internalID: -9140994978448358483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_23
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 182
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c94b2ec1f507d070800000000000000
+      internalID: 8130974188344920517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_24
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 183
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f80d8a30c4ca6810800000000000000
+      internalID: 1759434934336686329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_25
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 184
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9274ec1d7a57d7d0800000000000000
+      internalID: -2893744742160108898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_26
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 186
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7845c95c0fbe7c5b0800000000000000
+      internalID: -5348046613139139449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_27
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 187
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f379619738e07c0800000000000000
+      internalID: -4103197654394650804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_28
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 153
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d957867a584c5d30800000000000000
+      internalID: 4421488487543822805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_29
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 190
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259e0ed2a36b53e30800000000000000
+      internalID: 4482689365111269714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_30
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 153
+        width: 72
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7397166da75c80a0800000000000000
+      internalID: -6878026128647810180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_31
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 184
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0556629d398bcb410800000000000000
+      internalID: 1494272121523037520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_32
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 149
+        width: 72
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2749ac2bb9e197620800000000000000
+      internalID: 2772280699691635826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_33
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 187
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076f7c43c8b230810800000000000000
+      internalID: 1730274563021338224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_34
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 184
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57daa8bac5ab73b30800000000000000
+      internalID: 4267084079134584181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_35
+      rect:
+        serializedVersion: 2
+        x: 2158
+        y: 187
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd51c2e304ce58410800000000000000
+      internalID: 1478847813326214619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_36
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 182
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26533c28be60e2040800000000000000
+      internalID: 4624641475936990562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_37
+      rect:
+        serializedVersion: 2
+        x: 2171
+        y: 187
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00eb23eb535553f0800000000000000
+      internalID: -912731695354224626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_38
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 185
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bc22ec442e42070800000000000000
+      internalID: 8080832416553552756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_39
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 188
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d5dd6a4b1d808f0800000000000000
+      internalID: -573978378665894548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_40
+      rect:
+        serializedVersion: 2
+        x: 2767
+        y: 154
+        width: 68
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e882308d9106af0800000000000000
+      internalID: -405295550906724753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_41
+      rect:
+        serializedVersion: 2
+        x: 2780
+        y: 185
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63273d1858f5ed30800000000000000
+      internalID: 4460244063311307631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_42
+      rect:
+        serializedVersion: 2
+        x: 2802
+        y: 190
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8201ac4aef2dde330800000000000000
+      internalID: 3741878856542982184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_43
+      rect:
+        serializedVersion: 2
+        x: 2979
+        y: 149
+        width: 68
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27551ffed5595aa00800000000000000
+      internalID: 767183542226605426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_44
+      rect:
+        serializedVersion: 2
+        x: 3018
+        y: 181
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdc5a56112924900800000000000000
+      internalID: 667256298221718973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_45
+      rect:
+        serializedVersion: 2
+        x: 3192
+        y: 152
+        width: 66
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acff9ca36ec679d40800000000000000
+      internalID: 5591057198488354762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_46
+      rect:
+        serializedVersion: 2
+        x: 3234
+        y: 184
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d419fd2a1f78020800000000000000
+      internalID: 2344107812907470219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_47
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 153
+        width: 72
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74316b6bf82ec6520800000000000000
+      internalID: 2696779383761670983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_48
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 153
+        width: 72
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228c0ef88eedd66e0800000000000000
+      internalID: -1842571582097012702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_49
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 150
+        width: 72
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b951bb90b0ff390800000000000000
+      internalID: -7782489494651561127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_50
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 153
+        width: 72
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a315a6b4102088260800000000000000
+      internalID: 7099927017133068602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_51
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 153
+        width: 72
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7c9f2d12616f840800000000000000
+      internalID: 5257413949530949599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_52
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 151
+        width: 72
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d99dfb729e80ea0800000000000000
+      internalID: -5906214554364699376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_53
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 182
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56787a76c4c4d8490800000000000000
+      internalID: -7742448293339756699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_54
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 153
+        width: 72
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc02f8b5eb03aa70800000000000000
+      internalID: 8836919975109332168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_55
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 153
+        width: 72
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5f63ab0f7433f50800000000000000
+      internalID: 6859905756657284605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_56
+      rect:
+        serializedVersion: 2
+        x: 2342
+        y: 153
+        width: 70
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4054f4b73c72640800000000000000
+      internalID: 5055224041124988082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_57
+      rect:
+        serializedVersion: 2
+        x: 2358
+        y: 180
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1657f2ca67524ff10800000000000000
+      internalID: 2302506501118326113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_58
+      rect:
+        serializedVersion: 2
+        x: 2554
+        y: 154
+        width: 70
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440b59dbe6704d6f0800000000000000
+      internalID: -660895073108119484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bps_arcane_cast_59
+      rect:
+        serializedVersion: 2
+        x: 2569
+        y: 183
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19e0dbbd047b74b0800000000000000
+      internalID: -5441628122412685030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
